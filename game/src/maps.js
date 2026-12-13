@@ -1,0 +1,85 @@
+// maps.js — the three-chapter campaign: rout, seize, survive.
+export const MAPS = [
+  {
+    id: 'ford', chapter: 'Chapter I', title: 'The Broken Ford',
+    objective: 'rout', objectiveText: 'Rout the raiders — defeat every enemy',
+    intro: 'Raiders hold the far bank. Cross the bridge, use the woods, and drive them off.',
+    rows: [
+      '..FF....WW..F.',
+      '.F....H.WW....',
+      '....F...WW.HF.',
+      '..H.....BB....',
+      '.T...FF.WW..T.',
+      '.....F..WW....',
+      '..FF....WW.F..',
+      '....H.RRWW....',
+      '.F....RRWW.H..',
+      '...F..RRWW..F.',
+    ],
+    player: [
+      ['lord', 1, 4], ['knight', 2, 5], ['archer', 1, 6],
+      ['cleric', 0, 5], ['lancer', 2, 3], ['mage', 0, 3],
+    ],
+    enemy: [
+      ['brute', 11, 3], ['archer', 12, 2], ['knight', 10, 4],
+      ['mage', 12, 5], ['lancer', 11, 6], ['brute', 9, 3],
+    ],
+  },
+  {
+    id: 'keep', chapter: 'Chapter II', title: 'The Ember Keep',
+    objective: 'seize', objectiveText: 'Seize the throne with Maren, your lord',
+    intro: 'The keep gate is watched. Slip a flier over the peaks or fight up the road.',
+    rows: [
+      'MMMM..TT..MMMM',
+      'M...F.TS..F..M',
+      '..F....RR...F.',
+      '.H..FF.RR.FH..',
+      '....F..RR.....',
+      '..FF...RR..FF.',
+      '.T..H..RR..T..',
+      '....F..RR.F...',
+      '..H....RR...H.',
+      '.F..F..RR..F..',
+    ],
+    player: [
+      ['lord', 6, 9], ['knight', 5, 8], ['archer', 7, 9],
+      ['cleric', 6, 8], ['lancer', 4, 9], ['mage', 8, 9], ['skyrider', 3, 8],
+    ],
+    enemy: [
+      ['boss', 7, 1], ['knight', 6, 2], ['knight', 8, 2],
+      ['archer', 5, 3], ['mage', 9, 3], ['lancer', 7, 5],
+      ['brute', 4, 5], ['archer', 10, 5],
+    ],
+  },
+  {
+    id: 'dawn', chapter: 'Chapter III', title: 'Hold Until Dawn',
+    objective: 'survive', objectiveText: 'Survive 6 turns — or rout them all',
+    surviveTurns: 6,
+    intro: 'Night assault on the gate. Forts heal, forests hide. Dawn is six turns away.',
+    rows: [
+      '..F...GG...F..',
+      '.F..T.GG.T..F.',
+      '....FF..FF....',
+      '.H....RR....H.',
+      '..FF..RR..FF..',
+      '.....WBBW.....',
+      '.F..FW..WF..F.',
+      '....FW..WF....',
+      '..H.FW..WF.H..',
+      '.F...W..W...F.',
+    ],
+    player: [
+      ['lord', 6, 1], ['knight', 5, 2], ['archer', 7, 2],
+      ['cleric', 6, 0], ['lancer', 4, 3], ['mage', 8, 3], ['skyrider', 9, 1],
+    ],
+    enemy: [
+      ['brute', 3, 8], ['lancer', 6, 8], ['archer', 10, 8],
+      ['mage', 5, 9], ['knight', 8, 9], ['brute', 11, 7],
+      ['lancer', 2, 7], ['boss', 7, 9],
+    ],
+    reinforcements: [
+      { turn: 3, units: [['lancer', 0, 9], ['archer', 13, 9]] },
+      { turn: 5, units: [['brute', 6, 9], ['mage', 13, 6]] },
+    ],
+  },
+];
